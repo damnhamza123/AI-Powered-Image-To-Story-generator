@@ -139,6 +139,6 @@ Contributions, issues, and feature requests are welcome!
 Feel free to fork the repo and submit a pull request.
 
 👨‍💻 Author
-Your Name
-📧 your.email@example.com
-🌐 Your Portfolio or LinkedIn
+Muhammad Hamza
+📧 hamzakhanswati0@gmail.com
+
